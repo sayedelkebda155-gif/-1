@@ -1,0 +1,411 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>الصعيدي درينك</title>
+<meta name="description" content="الصعيدي فريش جوس درينك: عصائر طازجة وميلك شيك وحلويات. اطلب الآن على واتساب.">
+<meta name="theme-color" content="#0f2a1c">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--red:#e4570f;--red2:#ffd0a0;--bg:#eaf4ec;--ink:#1d1d1f;--W:min(110vw,820px)}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{font-family:Tahoma,"Segoe UI",system-ui,sans-serif;background:linear-gradient(180deg,#cdeee4 0%,#e1f2da 50%,#f0f6cd 100%) fixed;color:var(--ink);overflow-x:hidden}
+button{font:inherit;cursor:pointer;border:0;color:inherit;background:none}
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden}
+header{position:absolute;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;direction:ltr;padding:calc(env(safe-area-inset-top,0px) + 14px) 16px 0}
+.pill{border:1.5px solid rgba(0,0,0,.18);border-radius:99px;padding:8px 14px;font-size:13px;font-weight:700;background:rgba(255,255,255,.6);backdrop-filter:blur(6px);display:flex;gap:8px;align-items:center}
+.pill b{background:var(--red);color:#fff;border-radius:99px;min-width:22px;height:22px;display:grid;place-items:center;font-size:12px}
+.logo{position:absolute;z-index:20;left:50%;transform:translateX(-50%);top:calc(env(safe-area-inset-top,0px) + 14px);font-weight:900;color:var(--red);font-size:20px;white-space:nowrap}
+.logo img{height:68px;display:block}
+.dome{position:absolute;left:50%;bottom:calc(50svh - var(--W));width:var(--W);aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:var(--red)}
+.dome svg{position:absolute;inset:0;width:100%;height:100%;animation:spin 60s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.dome text{font:800 24px Arial,sans-serif;fill:var(--red2);text-transform:uppercase}
+#stage{position:absolute;inset:0;direction:ltr;touch-action:pan-y;cursor:grab;z-index:5}
+.jar{position:absolute;left:50%;top:40%;height:min(40svh,360px);aspect-ratio:3/4;transition:transform .8s cubic-bezier(.2,.8,.2,1),opacity .6s,filter .6s}
+.jar>svg,.jar>img{width:100%;height:100%;object-fit:contain;animation:fl 5s ease-in-out infinite;filter:drop-shadow(0 18px 18px rgba(0,0,0,.25));pointer-events:none}
+@keyframes fl{50%{transform:translateY(-12px) rotate(2deg)}}
+#chips{position:absolute;z-index:20;left:0;right:0;top:calc(env(safe-area-inset-top,0px) + 96px);display:flex;gap:8px;overflow-x:auto;padding:4px 16px;direction:ltr;scrollbar-width:none;justify-content:safe center}
+#chips::-webkit-scrollbar{display:none}
+.chip{flex:none;padding:7px 14px;border-radius:99px;background:rgba(255,255,255,.7);border:1.5px solid rgba(0,0,0,.12);font-weight:700;font-size:13px}.chip.on{background:var(--red);color:#fff;border-color:var(--red)}
+.jar>img.ph{object-fit:cover;border-radius:22px}.jar>img.cu{object-fit:contain}
+.im img.ph{width:100%;object-fit:cover;border-radius:12px}.th img.ph{width:40px;object-fit:cover;border-radius:6px}.big img.ph{border-radius:20px}
+.emo{display:grid;place-items:center;width:100%;height:100%;font-size:min(16svh,130px)}.im .emo{font-size:64px}.th .emo{font-size:30px}.big .emo{font-size:110px}
+.bar{height:26px;background:#8dc63f}
+.fab{position:fixed;z-index:30;right:14px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);display:grid;gap:10px}
+.f{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;box-shadow:0 8px 20px rgba(0,0,0,.28);transition:transform .2s}.f:active{transform:scale(.92)}
+.f{color:#fff;border:3px solid #fff;text-decoration:none}.f.w{background:#25d366}.f.c{background:#7a3b1d}.f svg{width:26px;height:26px}.f.w svg{width:30px;height:30px}
+#contact{max-width:1000px;margin:0 auto;padding:0 18px 130px;text-align:center}
+.cb{display:grid;gap:10px;max-width:420px;margin:6px auto 24px}.ph{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ph .btn{direction:ltr;padding:13px 10px;font-size:15px}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:15px 22px;border-radius:99px;font-weight:800;color:#fff;text-decoration:none;font-size:17px;box-shadow:0 6px 16px rgba(0,0,0,.14)}.btn:active{transform:scale(.98)}.btn.w{background:#25d366}.btn.p{background:#7a3b1d}.btn svg{width:22px;height:22px;flex:none}.btn.w svg{width:26px;height:26px}
+.br{list-style:none;padding:0;display:grid;gap:8px;font-size:14px;max-width:560px;margin:0 auto 14px}.br li{background:#fff;border:2px solid #bfe3c4;border-radius:14px;padding:10px 14px}
+.dl{font-weight:800;color:#7a3b1d}
+.wa{display:flex;align-items:center;justify-content:center;gap:8px}.wa svg{width:22px;height:22px}
+.nav{position:absolute;z-index:15;top:40%;width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,.7);font-size:22px;transform:translateY(-50%);box-shadow:0 4px 14px rgba(0,0,0,.15);display:grid;place-items:center}
+.info{position:absolute;z-index:10;left:0;right:0;bottom:calc(env(safe-area-inset-bottom,0px) + 28px);text-align:center;color:#fff;padding:0 20px}
+.info h1{font-size:clamp(26px,6vw,44px);font-weight:900}
+.info p{opacity:.85;font-size:14px;margin:4px 0 12px}
+.cta{background:#fff;color:var(--red);border-radius:99px;padding:11px 26px;font-weight:800;font-size:14px;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+.dots{display:flex;gap:7px;justify-content:center;margin-top:14px}
+.dots i{width:7px;height:7px;border-radius:9px;background:rgba(255,255,255,.4);transition:.3s}.dots i.on{width:22px;background:#fff}
+.scroll{display:block;margin-top:12px;font-size:11px;letter-spacing:2px;opacity:.8;color:#fff;text-decoration:none;text-transform:uppercase}
+#all{padding:56px 18px 40px;max-width:1000px;margin:auto}
+#all h2,#contact h2{font-size:22px;margin-bottom:20px;color:#fff;background:#7a3b1d;display:inline-block;padding:8px 24px;border-radius:99px}
+#grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.card{background:#fff;border:2px solid #bfe3c4;border-radius:20px;padding:12px;text-align:center;box-shadow:0 8px 24px rgba(0,0,0,.07)}
+.card .im{height:130px;display:grid;place-items:center;cursor:pointer}.card .im svg,.card .im img{height:100%}
+.card h3{font-size:15px;margin:8px 0 2px}.card span{color:var(--red);font-weight:800;font-size:14px}
+.card button{display:block;width:100%;margin-top:10px;background:var(--red);color:#fff;border-radius:99px;padding:9px;font-weight:700;font-size:13px}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:40;opacity:0;pointer-events:none;transition:.3s}.ov.on{opacity:1;pointer-events:auto}
+#sheet,#cart{position:fixed;z-index:50;background:#fff;transition:transform .45s cubic-bezier(.2,.8,.2,1)}
+#sheet{left:50%;bottom:0;width:min(100%,520px);transform:translate(-50%,110%);border-radius:28px 28px 0 0;padding:20px 22px calc(env(safe-area-inset-bottom,0px) + 22px);text-align:center}
+#sheet.on{transform:translate(-50%,0)}
+.big{height:220px;display:grid;place-items:center}.big svg,.big img{height:100%}
+#sheet h2{font-size:26px;color:var(--red)}.sd{opacity:.7;margin:4px 0}.pr{font-weight:900;font-size:20px;margin:8px 0}
+.q{display:flex;align-items:center;justify-content:center;gap:16px;margin:10px 0 14px;direction:ltr}
+.q button{width:36px;height:36px;border-radius:50%;background:#f0e4e4;color:var(--red);font-size:20px;font-weight:800}.q b{min-width:24px;font-size:18px;text-align:center}
+.q.s{margin:0;gap:8px}.q.s button{width:28px;height:28px;font-size:16px}
+.cta2,.wa{width:100%;border-radius:99px;padding:14px;font-weight:800;font-size:15px;color:#fff;background:var(--red)}.wa{background:#25d366}
+#cart{top:0;bottom:0;right:0;width:min(100%,400px);transform:translateX(105%);display:flex;flex-direction:column}#cart.on{transform:none}
+.ch{display:flex;justify-content:space-between;align-items:center;padding:18px 20px;border-bottom:1px solid #eee}.ch h2{color:var(--red)}.ch button{font-size:20px}
+.rows{flex:1;overflow:auto;padding:10px 16px}.em{text-align:center;opacity:.5;margin-top:40px}
+.row{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #f1f1f1}.th{width:40px;height:56px}.th svg,.th img{height:100%}.rn{flex:1;display:flex;flex-direction:column}.rn small{color:var(--red);font-weight:700}
+.cf{padding:14px 16px calc(env(safe-area-inset-bottom,0px) + 16px);border-top:1px solid #eee;display:grid;gap:8px}
+.cf input{border:1.5px solid #e3e3e3;border-radius:12px;padding:11px;font:inherit}
+.tt{display:flex;justify-content:space-between;font-size:17px;margin:4px 0}.cl{display:flex;align-items:center;justify-content:center;gap:8px;border:2px solid #7a3b1d;color:#7a3b1d;border-radius:99px;padding:12px;font-weight:800;font-size:15px;text-decoration:none}.cl svg{width:20px;height:20px}
+
+/* ===== تحسينات التصميم: صور أصغر + تنسيق ===== */
+:root{--brown:#7a3b1d;--cream:#fffaf0;--leaf:#8dc63f}
+body{font-family:"Cairo","Tajawal",Tahoma,"Segoe UI",system-ui,sans-serif;line-height:1.5}
+/* الكاروسيل: صور أصغر وتفضل جوه الشاشة */
+.jar{top:38%;height:min(30svh,250px)}
+.jar>img.ph{border-radius:20px;border:4px solid #fff;box-shadow:0 14px 28px rgba(0,0,0,.22);animation:none;filter:none}
+.jar>img.cu{filter:drop-shadow(0 14px 14px rgba(0,0,0,.22))}
+.jar>.emo{font-size:min(12svh,96px)}
+.nav{top:38%;width:38px;height:38px}
+.dome{bottom:calc(50svh - var(--W) - 20px)}
+#chips{top:calc(env(safe-area-inset-top,0px) + 92px)}
+.chip{box-shadow:0 2px 8px rgba(0,0,0,.06);transition:.2s}
+.chip.on{box-shadow:0 6px 14px rgba(228,87,15,.35)}
+.info{bottom:calc(env(safe-area-inset-bottom,0px) + 22px)}
+.info h1{font-size:clamp(22px,5.5vw,36px);text-shadow:0 2px 8px rgba(0,0,0,.2)}
+.dots{flex-wrap:wrap;gap:5px;max-width:300px;margin-inline:auto}
+.dots i{width:6px;height:6px}.dots i.on{width:18px}
+/* قسم المنتجات */
+#all{padding:48px 16px 28px}
+#all h2,#contact h2{font-size:21px;box-shadow:0 6px 14px rgba(122,59,29,.25)}
+#grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:16px}
+.card{display:flex;flex-direction:column;background:var(--cream);border:2px solid #bfe3c4;border-radius:22px;padding:12px;box-shadow:0 10px 24px rgba(0,0,0,.08);transition:transform .2s,box-shadow .2s}
+.card:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(0,0,0,.12)}
+.im{height:120px;background:linear-gradient(180deg,#fff,#f4faee);border-radius:16px;padding:8px;overflow:hidden}
+.card .im img{height:100%;width:100%;object-fit:contain}
+.card .im img.ph{object-fit:cover;border-radius:12px;width:auto;max-width:100%}
+.card .im img.cu{object-fit:contain}
+.card h3{font-size:14.5px;margin:10px 0 2px;min-height:2.9em;display:flex;align-items:center;justify-content:center;line-height:1.4}
+.card span{font-size:15px}
+.card button{margin-top:auto;padding:10px;box-shadow:0 5px 12px rgba(228,87,15,.3)}
+.card h3+span{margin-bottom:10px}
+/* صفحة المنتج والسلة */
+.big{height:170px}
+.big img.ph{height:100%;width:auto;max-width:100%;border:4px solid #fff;box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.th{width:48px;height:48px;flex:none}.th img{width:100%;height:100%;object-fit:cover;border-radius:10px}
+/* التواصل */
+.br li{background:var(--cream);box-shadow:0 4px 12px rgba(0,0,0,.05);line-height:1.7}
+.btn{transition:transform .15s}
+@media(min-width:700px){.jar{height:min(34svh,300px)}#grid{grid-template-columns:repeat(auto-fill,minmax(190px,1fr))}.im{height:150px}}
+@media(prefers-reduced-motion:reduce){.dome svg,.jar>svg,.jar>img{animation:none}}
+
+/* ===== الأرضية + اللوجو ===== */
+body{background:#0f2a1c}
+body::before{content:"";position:fixed;inset:0;z-index:-1;background:#0f2a1c var(--bgimg) center/cover no-repeat}
+body::after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,22,14,.35),rgba(6,22,14,.15) 40%,rgba(6,22,14,.45))}
+.logo{top:calc(env(safe-area-inset-top,0px) + 8px)}
+.logo img{height:78px;width:78px;object-fit:contain;padding:6px;border-radius:50%;background:#fff;border:3px solid #fff;box-shadow:0 0 0 4px rgba(255,255,255,.25),0 0 28px 6px rgba(255,208,160,.55),0 8px 20px rgba(0,0,0,.45)}
+.pill{background:rgba(255,255,255,.92);border-color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.chip{background:rgba(255,255,255,.92);border-color:rgba(255,255,255,.9)}
+.chip.on{border-color:var(--red)}
+#chips{top:calc(env(safe-area-inset-top,0px) + 100px)}
+.dl{color:#fff;text-shadow:0 2px 8px rgba(0,0,0,.5);font-size:16px}
+.scroll{text-shadow:0 1px 4px rgba(0,0,0,.4)}
+#all h2,#contact h2{border:2px solid rgba(255,255,255,.35)}
+
+/* ===== لوجو مضيء لوحده + شاشة تحميل ===== */
+:root{--bgimg:url("assets/6359500723.jpg")}
+.logo img{width:auto;height:72px;padding:0;border:0;border-radius:0;background:none;box-shadow:none;object-fit:contain;
+ filter:drop-shadow(0 0 8px rgba(255,214,170,.95)) drop-shadow(0 0 22px rgba(255,140,50,.7)) drop-shadow(0 0 40px rgba(255,120,30,.45));animation:glow 2.6s ease-in-out infinite}
+@keyframes glow{50%{filter:drop-shadow(0 0 12px rgba(255,226,190,1)) drop-shadow(0 0 30px rgba(255,150,60,.85)) drop-shadow(0 0 56px rgba(255,120,30,.6))}}
+#splash{position:fixed;inset:0;z-index:999;display:grid;place-items:center;background:linear-gradient(180deg,rgba(6,22,14,.4),rgba(6,22,14,.2) 45%,rgba(6,22,14,.5)),var(--bgimg) center/cover no-repeat,#0f2a1c;transition:opacity .8s ease,visibility .8s}
+#splash.out{opacity:0;visibility:hidden}
+.sp{position:relative;width:190px;height:190px;display:grid;place-items:center}
+.sp img{width:112px;height:112px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(255,214,170,.95)) drop-shadow(0 0 26px rgba(255,140,50,.8)) drop-shadow(0 0 48px rgba(255,120,30,.55));animation:glow 2s ease-in-out infinite}
+.sp i{position:absolute;inset:0;border-radius:50%;border:4px solid rgba(255,255,255,.14);border-top-color:#ffd0a0;border-right-color:#e4570f;animation:spin 1.1s linear infinite;filter:drop-shadow(0 0 8px rgba(255,140,50,.7))}
+body.ld{overflow:hidden}
+@media(prefers-reduced-motion:reduce){.logo img,.sp img{animation:none}}
+
+/* ===== لوجو أكبر + اللوجو نفسه هو اللي بيلف ===== */
+.logo img{height:104px}
+#chips{top:calc(env(safe-area-inset-top,0px) + 120px)}
+.sp{width:auto;height:auto}
+.sp i{display:none}
+.sp img{width:210px;height:auto;max-width:62vw;animation:logospin 2.4s cubic-bezier(.45,.05,.55,.95) infinite,glow 2s ease-in-out infinite}
+@keyframes logospin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.sp img{animation:glow 2s ease-in-out infinite}}
+@media(min-width:700px){.logo img{height:120px}.sp img{width:260px}}
+
+/* ===== لوجو أكبر ===== */
+.logo{top:calc(env(safe-area-inset-top,0px) + 6px)}
+.logo img{height:116px}
+#chips{top:calc(env(safe-area-inset-top,0px) + 134px)}
+.jar{top:42%}.nav{top:42%}
+.sp{width:250px;height:250px}
+.sp img{width:170px;height:170px}
+@media(min-width:700px){.logo img{height:130px}}
+
+/* ===== النسخة النهائية: أرضية الفواكه + ألوان موحدة ===== */
+body::after{background:linear-gradient(180deg,rgba(7,24,16,.80),rgba(7,24,16,.70) 45%,rgba(7,24,16,.86))}
+#splash{background:linear-gradient(180deg,rgba(7,24,16,.55),rgba(7,24,16,.40) 50%,rgba(7,24,16,.60)),var(--bgimg) center/cover no-repeat,#0f2a1c}
+.sp{width:auto;height:auto}
+.sp img{width:240px;height:auto;max-width:66vw;animation:logospin .9s linear infinite,glow 2s ease-in-out infinite}
+.logo img{height:128px}
+#chips{top:calc(env(safe-area-inset-top,0px) + 148px)}
+.jar{top:45%}.nav{top:45%}
+.dome{background:radial-gradient(circle at 50% 15%,#f56d1d,#d94a08)}
+.bar{height:14px;background:linear-gradient(90deg,#e4570f,#8dc63f)}
+.card,.br li{border-color:#f0dcc0}
+#all h2,#contact h2{background:#7a3b1d;border:2px solid rgba(255,255,255,.3)}
+@media(min-width:700px){.logo img{height:140px}.sp img{width:300px}}
+img.cp{object-view-box:inset(0 0 15% 0)}
+.hv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:0;pointer-events:none;background:#0f2a1c}
+.hvs{position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(7,24,16,.55) 0%,rgba(7,24,16,.25) 35%,rgba(7,24,16,.1) 60%,rgba(7,24,16,.35) 100%)}
+.hv::-webkit-media-controls,.hv::-webkit-media-controls-start-playback-button{display:none!important}
+
+/* فيديو تحت الدومة البرتقالي + واجهة أطول + الأصناف أنزل */
+.hero{height:calc(100svh + 80px)}
+#vid{position:relative;width:100%;background:#0f2a1c;border-top:6px solid var(--red);border-bottom:6px solid var(--leaf);overflow:hidden;box-shadow:0 -10px 30px rgba(0,0,0,.25)}
+#vid .hv{position:relative;inset:auto;display:block;width:100%;height:auto;aspect-ratio:16/9;min-height:240px;object-fit:cover;z-index:auto}
+#all{padding-top:96px}
+@media(min-width:700px){#vid .hv{min-height:0;max-height:70svh}}
+#vp{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;background:var(--red);border:3px solid #fff;display:none;place-items:center;box-shadow:0 0 0 6px rgba(228,87,15,.3),0 10px 28px rgba(0,0,0,.45);z-index:2}
+#vp.on{display:grid}
+#vf{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:1}
+</style>
+</head>
+<body class="ld">
+<div id="splash"><div class="sp"><img id="spl" alt=""></div></div>
+<section class="hero">
+<header><button class="pill" id="lang">EN</button><button class="pill" id="cartBtn"><span data-t="cart"></span><b id="cnt">0</b></button></header>
+<div class="logo" id="logo"></div><div id="chips"></div>
+<div class="dome"><svg viewBox="0 0 400 400"><defs><path id="rp" d="M200,200 m-170,0 a170,170 0 1,1 340,0 a170,170 0 1,1 -340,0"/></defs><text id="rt"><textPath id="tp" href="#rp"></textPath></text></svg></div>
+<div id="stage"></div>
+<button class="nav" style="left:12px" data-n="-1" aria-label="prev"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7a3b1d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button><button class="nav" style="right:12px" data-n="1" aria-label="next"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7a3b1d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="info"><h1 id="pn"></h1><p id="pd"></p><button class="cta" id="disc" data-t="disc"></button><div class="dots"></div><a class="scroll" href="#all" data-t="scroll"></a></div>
+</section>
+<section id="vid"><video id="hv" class="hv" autoplay muted loop playsinline preload="auto" poster="assets/8f599dc87a.jpg" disablepictureinpicture disableremoteplayback aria-hidden="true"></video><button id="vp" type="button" aria-label="تشغيل الفيديو"><svg viewBox="0 0 24 24" width="30" height="30"><path fill="#fff" d="M8 5v14l11-7z"/></svg></button></section>
+<section id="all"><h2 data-t="all"></h2><div id="grid"></div></section>
+<section id="contact"><h2 data-t="contact"></h2>
+<div class="cb"><a class="btn w" id="cw" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span data-t="wa2"></span></a><div class="ph"><a class="btn p" id="c1"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span id="n1"></span></a><a class="btn p" id="c2"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg><span id="n2"></span></a></div></div>
+<ul class="br"><li>الفرع الأول: محطة جامع سلامة - بجوار ميادة فاشون والمطعم السوري</li><li>الفرع الثاني: ترعة الشابوري - بجوار حلويات أبو محرم أمام السلام للملابس</li><li>الفرع الثالث: محطة جامع أبو الهنا - بجوار البن اليمني</li></ul>
+<p class="dl">خدمة توصيل الطلبات 24 ساعة</p></section>
+<div class="bar"></div>
+<div class="fab"><a id="fabc" class="f c" aria-label="call"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a><a id="fabw" class="f w" target="_blank" rel="noopener" aria-label="whatsapp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a></div>
+<div class="ov" id="ov"></div><aside id="sheet"></aside><aside id="cart"></aside>
+<script>
+/* ===== إعدادات: غيّر الرقم والاسم والمنتجات من هنا ===== */
+const CFG={
+  wa:"201063631262",                      // رقم الواتساب بصيغة دولية بدون + (مصر: 20 + الرقم بدون صفر)
+  tel:["01063631262","01152435155"],
+  brand:{ar:"الصعيدي درينك",en:"El Saidi Drink"},
+  logo:"assets/f210cb67ac.webp",                                 // رابط اللوجو (اختياري)
+  ring:"FRESH JUICE • 100% NATURAL • "     // الكلام الدايري على القوس
+};
+// img: ضع رابط صورة المنتج (PNG شفاف) وهتحل محل الرسمة
+const CATS=[{"k": "shake", "ar": "ميلك شيك", "en": "Milkshake", "r": "3/4"}, {"k": "vit", "ar": "الفيتامينات", "en": "Vitamin Juices", "r": "3/4"}, {"k": "soda", "ar": "الصودا", "en": "Soda", "r": "3/4"}, {"k": "smooth", "ar": "سموزي", "en": "Smoothie", "r": "3/4"}, {"k": "fresh", "ar": "عصائر فريش", "en": "Fresh Juices", "r": "3/4"}, {"k": "fakh", "ar": "فخفخينا", "en": "Fakhfakhina", "r": "1/1"}, {"k": "rice", "ar": "رز باللبن", "en": "Rice Pudding", "r": "1/1"}, {"k": "tagen", "ar": "طواجن وحلو", "en": "Tagens & Sweets", "r": "1/1"}, {"k": "kosh", "ar": "كشري حلو", "en": "Sweet Koshary", "r": "1/1"}, {"k": "qash", "ar": "القشطوطة", "en": "Qashtouta", "r": "1/1"}, {"k": "ice", "ar": "آيس كريم", "en": "Ice Cream", "r": "3/4"}, {"k": "waffle", "ar": "وافل وبان كيك", "en": "Waffle & Pancake", "r": "1/1"}, {"k": "yog", "ar": "زبادي ورضعات", "en": "Yogurt & Rade3at", "r": "3/4"}, {"k": "choc", "ar": "شوكولاتة ومكسرات", "en": "Chocolate & Nuts", "r": "3/4"}, {"k": "drinks", "ar": "مشروبات", "en": "Drinks", "r": "1/1"}];
+const G=[{"u": "assets/93d089541e.webp", "t": "cu"}, {"u": "assets/39b3dbedd3.webp", "t": "cu"}, {"u": "assets/0110b4375b.webp", "t": "cu"}, {"u": "assets/4bdc1849b6.webp", "t": "cu"}, {"u": "assets/65d550c61a.jpg", "t": "ph"}, {"u": "assets/8b071543a7.jpg", "t": "ph"}];
+const P=[{"k":"shake","ar":"ميلك زبادي بلو بيري","pr":60,"img":"assets/10b3caf730.jpg","t":"ph","id":1},{"k":"shake","ar":"ميلك شوكولاتة","pr":60,"img":"assets/e539afd1be.jpg","t":"ph","id":2},{"k":"shake","ar":"هوهوز شوكولاتة","pr":60,"img":"assets/22711afb20.jpg","t":"ph","id":3},{"k":"shake","ar":"جلاكسي","pr":70,"img":"assets/23b4743223.jpg","t":"ph","id":4},{"k":"shake","ar":"مانجو","pr":60,"img":"assets/221ad2a662.jpg","t":"ph","id":5},{"k":"shake","ar":"فانيليا كاجو","pr":90,"img":"assets/e26938904d.jpg","t":"ph","id":6},{"k":"shake","ar":"بيستاشيو (فستق)","pr":65,"img":"assets/62faa5ced4.jpg","t":"ph","id":7},{"k":"shake","ar":"ميلك كراميل","pr":60,"img":"assets/e95ded6f23.jpg","t":"ph","id":8},{"k":"shake","ar":"توينكز","pr":60,"img":"assets/cfd4788a2e.jpg","t":"ph","id":9},{"k":"shake","ar":"ميلك لوتس","pr":60,"img":"assets/b988376420.jpg","t":"ph","id":10},{"k":"shake","ar":"كيت كات","pr":70,"img":"assets/0b68689023.jpg","t":"ph","id":11},{"k":"shake","ar":"سنيكرز","pr":70,"img":"assets/c681bd7dcb.jpg","t":"ph","id":12},{"k":"shake","ar":"ميلك فراولة","pr":60,"img":"assets/054091aee3.jpg","t":"ph","id":13},{"k":"shake","ar":"آيس كوفي","pr":60,"img":"assets/eeb8384806.jpg","t":"ph","id":14},{"k":"shake","ar":"أوريو شوكولاتة","pr":60,"img":"assets/11f95d4f99.jpg","t":"ph","id":15},{"k":"shake","ar":"ميلك فانيليا","pr":60,"img":"assets/cab776b0d7.jpg","t":"ph","id":16},{"k":"shake","ar":"بلو بيري (توت)","pr":60,"img":"assets/03b9b41618.jpg","t":"ph","id":17},{"k":"vit","ar":"فيتامين سي","pr":50,"img":"assets/dc4c512368.jpg","t":"ph","id":18},{"k":"vit","ar":"صاروخ","pr":60,"img":"assets/60e42531e2.jpg","t":"ph","id":19},{"k":"vit","ar":"الساحر","pr":60,"img":"assets/8511d17abb.jpg","t":"ph","id":20},{"k":"vit","ar":"بطوط","pr":60,"img":"assets/bdf36c8398.jpg","t":"ph","id":21},{"k":"vit","ar":"مصراوي","pr":90,"img":"assets/d72b68a81f.jpg","t":"ph","id":22},{"k":"vit","ar":"سوبر فياجرا","pr":100,"img":"assets/b7e13d27b4.jpg","t":"ph","id":23},{"k":"vit","ar":"هركليز","pr":80,"img":"assets/42fadb9f34.jpg","t":"ph","id":24},{"k":"vit","ar":"ابو تربكة","pr":60,"img":"assets/52392cbaec.jpg","t":"ph","id":25},{"k":"vit","ar":"عرابيسي","pr":90,"img":"assets/5ca8cdbc08.jpg","t":"ph","id":26},{"k":"vit","ar":"الخد الجميل","pr":70,"img":"assets/cac1e236f5.jpg","t":"ph","id":27},{"k":"vit","ar":"بينا كولا","pr":70,"img":"assets/988df8256c.jpg","t":"ph","id":28},{"k":"vit","ar":"كوكتيل نصف ضربة","pr":45,"img":"assets/78f5ff6793.jpg","t":"ph","id":29},{"k":"soda","ar":"موهيتو","pr":45,"img":"assets/f8f6d395ab.jpg","t":"ph","id":30},{"k":"soda","ar":"جيلي كولا","pr":45,"img":"assets/0b23e7c814.jpg","t":"ph","id":31},{"k":"soda","ar":"صودا أناناس","pr":45,"img":"assets/9e1f799da1.jpg","t":"ph","id":32},{"k":"soda","ar":"موهيتو فراولة","pr":45,"img":"assets/0941f47c17.jpg","t":"ph","id":33},{"k":"soda","ar":"صودا فراولة","pr":45,"img":"assets/779cba7b3c.jpg","t":"ph","id":34},{"k":"soda","ar":"صودا كيوي","pr":45,"img":"assets/a04198b3d1.jpg","t":"ph","id":35},{"k":"soda","ar":"صودا توت","pr":45,"img":"assets/116988086b.jpg","t":"ph","id":36},{"k":"soda","ar":"موهيتو مانجا","pr":45,"img":"assets/8e02f8d1a4.jpg","t":"ph","id":37},{"k":"smooth","ar":"بلو بيري (توت)","pr":50,"img":"assets/28906b31ac.jpg","t":"ph","id":38},{"k":"smooth","ar":"مانجو","pr":50,"img":"assets/a6af92913e.jpg","t":"ph","id":39},{"k":"smooth","ar":"فراولة","pr":50,"img":"assets/1d11d69c72.jpg","t":"ph","id":40},{"k":"smooth","ar":"كيوي","pr":50,"img":"assets/8b395f876c.jpg","t":"ph","id":41},{"k":"smooth","ar":"بطيخ نعناع","pr":50,"img":"assets/96d0076548.jpg","t":"ph","id":42},{"k":"smooth","ar":"بطيخ","pr":50,"img":"assets/5bf37354ee.jpg","t":"ph","id":43},{"k":"smooth","ar":"مانجو خوخ","pr":50,"img":"assets/1ab0f3d851.jpg","t":"ph","id":44},{"k":"smooth","ar":"ليمون نعناع","pr":50,"img":"assets/0554246666.jpg","t":"ph","id":45},{"k":"fakh","ar":"فروت سلاط آيس","pr":60,"img":"assets/68259d5089.jpg","t":"ph","id":46},{"k":"fakh","ar":"قنبلة لايت","pr":65,"img":"assets/d59a06d989.jpg","t":"ph","id":47},{"k":"fakh","ar":"قنبلة الصعيدي","pr":80,"img":"assets/5e60557026.jpg","t":"ph","id":48},{"k":"fakh","ar":"كوكتيل بالكريمة","pr":65,"img":"assets/d521f15931.jpg","t":"ph","id":49},{"k":"fakh","ar":"الغرقانة","pr":85,"img":"assets/a44e10638c.jpg","t":"ph","id":50},{"k":"fakh","ar":"فروت سلاط لايت","pr":65,"img":"assets/22d3bae03f.jpg","t":"ph","id":51},{"k":"fakh","ar":"قطع بطيخ","pr":35,"img":"assets/70c2512817.jpg","t":"ph","id":52},{"k":"fakh","ar":"ميجا شوكولاتة","pr":75,"img":"assets/1f0625eeba.jpg","t":"ph","id":53},{"k":"fakh","ar":"قطع كيوي","pr":70,"img":"assets/92e3c537a5.jpg","t":"ph","id":54},{"k":"rice","ar":"رز باللبن مشكل (١)","pr":60,"img":"assets/d75c2ea59c.jpg","t":"ph","id":55},{"k":"rice","ar":"رز باللبن مشكل (٢)","pr":60,"img":"assets/cd1eda3ad3.jpg","t":"ph","id":56},{"k":"rice","ar":"رز باللبن مشكل (٣)","pr":60,"img":"assets/4017e60825.jpg","t":"ph","id":57},{"k":"rice","ar":"رز باللبن سادة","pr":35,"img":"assets/ee242fee2c.jpg","t":"ph","id":58},{"k":"rice","ar":"رز باللبن قشطة مكسرات","pr":70,"img":"assets/84e54d098a.jpg","t":"ph","id":59},{"k":"rice","ar":"رز باللبن هوهوز","pr":60,"img":"assets/560f2220b5.jpg","t":"ph","id":60},{"k":"rice","ar":"رز باللبن هوهوز مانجو أو فراولة","pr":60,"img":"assets/66481275eb.jpg","t":"ph","id":61},{"k":"rice","ar":"رز باللبن لوتس","pr":60,"img":"assets/dc21673670.jpg","t":"ph","id":62},{"k":"rice","ar":"رز باللبن مانجو","pr":60,"img":"assets/f1b9c93282.jpg","t":"ph","id":63},{"k":"rice","ar":"رز باللبن ميكس","pr":60,"img":"assets/876e79058b.jpg","t":"ph","id":64},{"k":"tagen","ar":"طاجن نوتيلا","pr":55,"img":"assets/7a418e845a.jpg","t":"ph","id":65},{"k":"tagen","ar":"طاجن نوتيلا بيستاشيو","pr":60,"img":"assets/dbde07cbc9.jpg","t":"ph","id":66},{"k":"tagen","ar":"ديسباسيتو أوريو","pr":75,"img":"assets/e5a233db3f.jpg","t":"ph","id":67},{"k":"tagen","ar":"ديسباسيتو","pr":70,"img":"assets/d1d8521183.jpg","t":"ph","id":68},{"k":"tagen","ar":"مولتون كيك شوكولاتة","pr":65,"img":"assets/5bfa8a7c30.jpg","t":"ph","id":69},{"k":"tagen","ar":"مولتون كيك بيستاشيو","pr":70,"img":"assets/38b5324369.jpg","t":"ph","id":70},{"k":"kosh","ar":"كشري حلو ميكس","pr":75,"img":"assets/82cd3bea7d.jpg","t":"ph","id":71},{"k":"kosh","ar":"كشري حلو فراولة","pr":75,"img":"assets/af8d43cd97.jpg","t":"ph","id":72},{"k":"kosh","ar":"كشري حلو فراولة لوتس","pr":75,"img":"assets/e6a3511620.jpg","t":"ph","id":73},{"k":"kosh","ar":"كشري حلو فراولة نوتيلا","pr":75,"img":"assets/8ed96f6085.jpg","t":"ph","id":74},{"k":"kosh","ar":"كشري حلو مانجو لوتس","pr":75,"img":"assets/4bdb67396c.jpg","t":"ph","id":75},{"k":"kosh","ar":"كشري حلو بيستاشيو مكسرات","pr":80,"img":"assets/81d00bad8f.jpg","t":"ph","id":76},{"k":"kosh","ar":"كشري حلو مانجو فراولة","pr":75,"img":"assets/ccef97fe4a.jpg","t":"ph","id":77},{"k":"kosh","ar":"كشري حلو مانجو","pr":75,"img":"assets/d2075c74d8.jpg","t":"ph","id":78},{"k":"qash","ar":"قشطوطة أوريو","pr":75,"img":"assets/e3a68653df.jpg","t":"ph","id":79},{"k":"qash","ar":"قشطوطة بيستاشيو مكسرات","pr":80,"img":"assets/c1eb519bd5.jpg","t":"ph","id":80},{"k":"qash","ar":"قشطوطة ميكس","pr":75,"img":"assets/e7342dab4c.jpg","t":"ph","id":81},{"k":"qash","ar":"قشطوطة الرعشة","pr":75,"img":"assets/548af248a5.jpg","t":"ph","id":82},{"k":"qash","ar":"قشطوطة لوتس","pr":75,"img":"assets/3c4a9bc86c.jpg","t":"ph","id":83},{"k":"ice","ar":"شجرة مانجو","pr":70,"img":"assets/5a108aecc8.webp","t":"cu","id":84},{"k":"ice","ar":"بلو بيري كريمة","pr":50,"img":"assets/b162393f96.webp","t":"cu","id":85},{"k":"ice","ar":"ميلك فراولة كريمة","pr":50,"img":"assets/8bc45ea7cd.webp","t":"cu","id":86},{"k":"ice","ar":"كوكتيل بالكريمة","pr":50,"img":"assets/58cf04bf20.webp","t":"cu","id":87},{"k":"ice","ar":"ميلك لوتس كريمة","pr":50,"img":"assets/44ba56fa7e.webp","t":"cu","id":88},{"k":"ice","ar":"ميلك هوهوز كريمة","pr":50,"img":"assets/5680cb13ca.webp","t":"cu","id":89},{"k":"ice","ar":"مانجو كريمة","pr":60,"img":"assets/bdf0638dbe.webp","t":"cu","id":90},{"k":"ice","ar":"برادآيس","pr":80,"img":"assets/6baf318503.webp","t":"cu","id":91},{"k":"ice","ar":"كوكتيل فواكه","pr":40,"img":"assets/fcd550cb05.webp","t":"cu","id":92},{"k":"ice","ar":"آيس كريم (٢ بولة)","pr":25,"g":5,"id":93},{"k":"ice","ar":"آيس كريم (٣ بولة)","pr":35,"g":5,"id":94},{"k":"fresh","ar":"مانجو","pr":40,"id":95,"img":"assets/4c71831bd4.webp","t":"cu"},{"k":"fresh","ar":"برتقال","pr":30,"id":96,"img":"assets/9fd235ad87.webp","t":"cu"},{"k":"fresh","ar":"جوافة سادة","pr":45,"id":97,"img":"assets/cbb26be1ff.webp","t":"cu"},{"k":"fresh","ar":"جوافة باللبن","pr":50,"id":98,"img":"assets/cbb26be1ff.webp","t":"cu"},{"k":"fresh","ar":"فراولة عصير","pr":40,"id":99,"img":"assets/378a8fa638.webp","t":"cu"},{"k":"fresh","ar":"فراولة باللبن","pr":45,"id":100,"img":"assets/378a8fa638.webp","t":"cu"},{"k":"fresh","ar":"موز باللبن","pr":50,"id":101,"img":"assets/5e190527f8.webp","t":"cu"},{"k":"fresh","ar":"كانتالوب سادة","pr":45,"id":102,"img":"assets/8a6cf8d00e.webp","t":"cu"},{"k":"fresh","ar":"كانتالوب باللبن","pr":50,"id":103,"img":"assets/e3d3932247.webp","t":"cu"},{"k":"fresh","ar":"ليمون سادة","pr":40,"id":104,"img":"assets/0ce39d9a62.webp","t":"cu"},{"k":"fresh","ar":"ليمون فرنساوي","pr":40,"id":105,"img":"assets/0ce39d9a62.webp","t":"cu"},{"k":"fresh","ar":"برقوق سادة","pr":45,"id":106,"img":"assets/c889261be9.webp","t":"cu"},{"k":"fresh","ar":"برقوق باللبن","pr":50,"id":107,"img":"assets/c889261be9.webp","t":"cu"},{"k":"fresh","ar":"خوخ سادة","pr":45,"id":108,"img":"assets/abd3ee0281.webp","t":"cu"},{"k":"fresh","ar":"خوخ باللبن","pr":50,"id":109,"img":"assets/abd3ee0281.webp","t":"cu"},{"k":"fresh","ar":"رمان حب","pr":35,"id":110,"img":"assets/c1cb5ed9f6.webp","t":"cu"},{"k":"fresh","ar":"رمان عصير","pr":45,"id":111,"img":"assets/c1cb5ed9f6.webp","t":"cu"},{"k":"fresh","ar":"بطيخ","pr":40,"id":112,"img":"assets/a2cba08b8e.webp","t":"cu"},{"k":"fresh","ar":"بطيخ قطع","pr":35,"id":113,"img":"assets/a2cba08b8e.webp","t":"cu"},{"k":"fresh","ar":"تفاح أحمر / أصفر","pr":50,"id":114,"img":"assets/a3c043725b.webp","t":"cu"},{"k":"fresh","ar":"بلح باللبن والعسل","pr":60,"id":115,"img":"assets/863bd60c96.webp","t":"cu"},{"k":"fresh","ar":"كيوي سادة","pr":60,"g":1,"h":0,"id":116},{"k":"fresh","ar":"كيوي باللبن","pr":65,"g":1,"h":10,"id":117},{"k":"fresh","ar":"أفوكادو وعسل سادة","pr":80,"id":118,"img":"assets/521107ea68.webp","t":"cu"},{"k":"fresh","ar":"أفوكادو مكسرات","pr":100,"id":119,"img":"assets/521107ea68.webp","t":"cu"},{"k":"fresh","ar":"أفوكادو مكسرات فواكه","pr":120,"id":120,"img":"assets/521107ea68.webp","t":"cu"},{"k":"fresh","ar":"أفوكادو مانجو","pr":80,"id":121,"img":"assets/521107ea68.webp","t":"cu"},{"k":"fresh","ar":"مانجو عصير","pr":45,"id":122,"img":"assets/4c71831bd4.webp","t":"cu"},{"k":"fresh","ar":"مانجو قطع موز","pr":60,"id":123,"img":"assets/4c71831bd4.webp","t":"cu"},{"k":"fresh","ar":"مانجو قطع تفاح","pr":60,"id":124,"img":"assets/a3c043725b.webp","t":"cu"},{"k":"fresh","ar":"مانجو آيس كريم","pr":50,"id":125,"img":"assets/4c71831bd4.webp","t":"cu"},{"k":"fresh","ar":"مانجو خوخ","pr":60,"id":126,"img":"assets/abc9f92010.webp","t":"cu"},{"k":"fresh","ar":"مانجو اناناس","pr":60,"id":127,"img":"assets/b7788b146d.webp","t":"cu"},{"k":"yog","ar":"زبادي سادة / عسل","pr":45,"g":3,"id":128},{"k":"yog","ar":"زبادي مانجو","pr":60,"g":3,"id":129},{"k":"yog","ar":"زبادي فراولة","pr":60,"g":3,"id":130},{"k":"yog","ar":"زبادي بلو بيري","pr":60,"g":3,"id":131},{"k":"yog","ar":"زبادي بلح و عسل","pr":60,"g":3,"id":132},{"k":"yog","ar":"زبادي كيوي","pr":60,"g":3,"id":133},{"k":"yog","ar":"زبادي خوخ","pr":60,"g":3,"id":134},{"k":"yog","ar":"زبادي فواكه قطع","pr":90,"g":3,"id":135},{"k":"yog","ar":"رضعة الأسد","pr":60,"g":2,"d":"آيس + مانجو + فانيليا + موز + سوبيا","id":136},{"k":"yog","ar":"رضعة الفيل","pr":60,"g":2,"d":"آيس + فانيليا + شوكولاتة + سوبيا","id":137},{"k":"yog","ar":"رضعة لبن العصفور","pr":60,"g":2,"d":"بلح + لبن + كيوي + عسل","id":138},{"k":"yog","ar":"رضعة سيد قشطة","pr":60,"g":2,"d":"بلح + لبن + حلاوة + عسل","id":139},{"k":"yog","ar":"رضعة الغابة","pr":60,"g":2,"d":"آيس شوكولاتة + موز + سوداني + سوبيا","id":140},{"k":"yog","ar":"رضعة الحوت","pr":60,"g":2,"d":"آيس + كانتالوب + فانيليا + سوبيا","id":141},{"k":"yog","ar":"رضعة الغزال","pr":60,"g":2,"d":"بلح + كيوي + سوبيا","id":142},{"k":"choc","ar":"شوكولاتة كيت كات","pr":60,"g":2,"id":143},{"k":"choc","ar":"شوكولاتة بوريو","pr":60,"g":2,"id":144},{"k":"choc","ar":"شوكولاتة توينكز","pr":60,"g":2,"id":145},{"k":"choc","ar":"شوكولاتة هوهوز","pr":60,"g":2,"id":146},{"k":"choc","ar":"شوكولاتة جلاكسي","pr":70,"g":2,"id":147},{"k":"choc","ar":"شوكولاتة أوريو","pr":60,"g":2,"id":148},{"k":"choc","ar":"شوكولاتة سنيكرز","pr":70,"g":2,"id":149},{"k":"choc","ar":"شوكولاتة لوتس","pr":60,"g":2,"id":150},{"k":"choc","ar":"شوكولاتة كيندر شوكولاتة","pr":70,"g":2,"id":151},{"k":"choc","ar":"مكسرات سوداني","pr":60,"e":"🥜","d":"فانيليا + شوكولاتة + زبادي توت","id":152},{"k":"choc","ar":"مكسرات كاجو","pr":95,"e":"🥜","d":"فانيليا + شوكولاتة + زبادي توت","id":153},{"k":"choc","ar":"مكسرات بندق","pr":90,"e":"🥜","d":"فانيليا + شوكولاتة + زبادي توت","id":154},{"k":"choc","ar":"مكسرات لوز","pr":90,"e":"🥜","d":"فانيليا + شوكولاتة + زبادي توت","id":155},{"k":"choc","ar":"مكسرات بلح مكسرات","pr":70,"e":"🥜","d":"فانيليا + شوكولاتة + زبادي توت","id":156},{"k":"waffle","ar":"وافل لوتس","pr":45,"id":157,"img":"assets/00630e07ce.webp","t":"cu"},{"k":"waffle","ar":"وافل نوتيلا","pr":45,"d":"دارك + وايت + صوصات","id":158,"img":"assets/917849b2d4.webp","t":"cu"},{"k":"waffle","ar":"وافل أوريو + هوهوز + توينكز","pr":50,"id":159,"img":"assets/70a00bc21e.webp","t":"cu"},{"k":"waffle","ar":"وافل موز","pr":50,"id":160,"img":"assets/cb3ce2cc00.webp","t":"cu"},{"k":"waffle","ar":"وافل آيس كريم","pr":60,"id":161,"img":"assets/faa7bc4147.webp","t":"cu"},{"k":"waffle","ar":"وافل فواكه","pr":70,"id":162,"img":"assets/11ba9918d4.webp","t":"cu"},{"k":"waffle","ar":"وافل كيندر / بيستاشيو","pr":50,"id":163,"img":"assets/be27ee9299.webp","t":"cu"},{"k":"waffle","ar":"وافل فور سيزون","pr":60,"id":164,"img":"assets/c0b21f9609.webp","t":"cu"},{"k":"waffle","ar":"فريسكا توينكز / موز","pr":30,"id":165,"img":"assets/cb3ce2cc00.webp","t":"cu"},{"k":"waffle","ar":"فريسكا نوتيلا / لوتس","pr":25,"id":166,"img":"assets/917849b2d4.webp","t":"cu"},{"k":"waffle","ar":"فريسكا هوهوز / أوريو","pr":30,"id":167,"img":"assets/667bea28e1.webp","t":"cu"},{"k":"waffle","ar":"فريسكا ماندولين / كيندر / روشية","pr":35,"id":168,"img":"assets/24f0026a1c.webp","t":"cu"},{"k":"waffle","ar":"فريسكا كيت كات / جلاكسي / سنيكرز","pr":35,"id":169,"img":"assets/b3b95eca17.webp","t":"cu"},{"k":"waffle","ar":"بان كيك","pr":40,"id":170,"img":"assets/40a473a8ba.webp","t":"cu"},{"k":"waffle","ar":"بان كيك بيستاشيو / كيندر","pr":50,"id":171,"img":"assets/1e2ec7a25f.webp","t":"cu"},{"k":"waffle","ar":"بان كيك فواكه","pr":50,"id":172,"img":"assets/1c3748dbab.webp","t":"cu"},{"k":"waffle","ar":"إضافة نوتيلا","pr":15,"d":"إضافة","id":173,"img":"assets/4e1ef5e159.webp","t":"cu"},{"k":"waffle","ar":"إضافة لوتس","pr":15,"d":"إضافة","id":174,"img":"assets/00630e07ce.webp","t":"cu"},{"k":"waffle","ar":"إضافة بيستاشيو","pr":20,"d":"إضافة","id":175,"img":"assets/c6765b0589.webp","t":"cu"},{"k":"waffle","ar":"إضافة مكسرات","pr":25,"d":"إضافة","id":176,"img":"assets/4d9cc1687f.webp","t":"cu"},{"k":"drinks","ar":"شاي","pr":10,"e":"☕","id":177},{"k":"drinks","ar":"شاي اخضر","pr":15,"e":"🍵","id":178},{"k":"drinks","ar":"قهوة تركي","pr":20,"e":"☕","id":179},{"k":"drinks","ar":"قهوة فرنساوي","pr":25,"e":"☕","id":180},{"k":"drinks","ar":"نسكافية","pr":20,"e":"☕","id":181},{"k":"drinks","ar":"نسكافية حليب","pr":25,"e":"☕","id":182},{"k":"drinks","ar":"كوفي ميكس","pr":15,"e":"☕","id":183},{"k":"drinks","ar":"ينسون / نعناع / كركديه","pr":15,"e":"🍵","id":184},{"k":"drinks","ar":"مياه صغيرة","pr":10,"e":"💧","id":185},{"k":"drinks","ar":"مياه كبيرة","pr":15,"e":"💧","id":186},{"k":"drinks","ar":"أي حاجة ساقعة","pr":25,"e":"🥤","id":187}];
+/* ======================================================= */
+const T={ar:{cart:"السلة",add:"أضف للسلة",disc:"اكتشف المنتج",scroll:"اسحب لتكتشف",all:"كل المنتجات",tot:"الإجمالي",co:"إتمام الطلب على واتساب",empty:"السلة فاضية",nm:"الاسم (اختياري)",ad:"العنوان (اختياري)",cur:"ج.م",now:"اطلب الآن على واتساب",contact:"تواصل معنا",wa2:"كلمنا على واتساب",call:"أو اتصل بنا",lang:"EN"},
+ en:{cart:"Cart",add:"Add to cart",disc:"Discover the product",scroll:"Scroll to discover",all:"All products",tot:"Total",co:"Checkout on WhatsApp",empty:"Your cart is empty",nm:"Name (optional)",ad:"Address (optional)",cur:"EGP",now:"Order now on WhatsApp",contact:"Contact us",wa2:"Chat on WhatsApp",call:"Or call us",lang:"عربي"}};
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+let L="ar",cur=0,cat="shake",cart={},sp=null,sq=1,last=0;
+const t=k=>T[L][k],nm=p=>p[L]||p.ar,ds=p=>p.d||CATS.find(c=>c.k==p.k)[L];
+const IC={'☕':`<svg viewBox="0 0 100 100"><path d="M38 31c-4-5 4-8 0-14M48 31c-4-5 4-8 0-14M58 31c-4-5 4-8 0-14" fill="none" stroke="#f59e42" stroke-width="4" stroke-linecap="round"/><ellipse cx="48" cy="83" rx="34" ry="6.5" fill="#fff" stroke="#7a3b1d" stroke-width="4"/><path d="M70 47h6a8.5 8.5 0 0 1 0 17h-8" fill="none" stroke="#7a3b1d" stroke-width="4.5" stroke-linecap="round"/><path d="M25 42h46v12c0 13-10 23-23 23S25 67 25 54z" fill="#fff" stroke="#7a3b1d" stroke-width="4" stroke-linejoin="round"/><ellipse cx="48" cy="42" rx="23" ry="5.5" fill="#8b4a26" stroke="#7a3b1d" stroke-width="4"/><path d="M32 55v7" stroke="#eadccb" stroke-width="3.5" stroke-linecap="round"/></svg>`,
+'🍵':`<svg viewBox="0 0 100 100"><path d="M40 30c-4-5 4-8 0-14M50 30c-4-5 4-8 0-14M60 30c-4-5 4-8 0-14" fill="none" stroke="#f59e42" stroke-width="4" stroke-linecap="round"/><path d="M30 38h40l-4 41a8 8 0 0 1-8 7H42a8 8 0 0 1-8-7z" fill="#fff" fill-opacity=".6"/><path d="M31.2 50h37.6l-2.8 29a8 8 0 0 1-8 7H42a8 8 0 0 1-8-7z" fill="#a6d65a"/><path d="M30 38h40l-4 41a8 8 0 0 1-8 7H42a8 8 0 0 1-8-7z" fill="none" stroke="#2e7d32" stroke-width="4" stroke-linejoin="round"/><path d="M39 56l2 19" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".7"/><path d="M60 46c0-9 7-13 15-13 0 8-6 14-15 13z" fill="#4caf50" stroke="#2e7d32" stroke-width="3" stroke-linejoin="round"/></svg>`,
+'💧':`<svg viewBox="0 0 100 100"><path d="M43 18h14v8c0 4 10 6 10 16v38a8 8 0 0 1-8 8H41a8 8 0 0 1-8-8V42c0-10 10-12 10-16z" fill="#e3f5fd"/><path d="M33 54q8.5-6 17 0t17 0v26a8 8 0 0 1-8 8H41a8 8 0 0 1-8-8z" fill="#4db6e8"/><path d="M43 18h14v8c0 4 10 6 10 16v38a8 8 0 0 1-8 8H41a8 8 0 0 1-8-8V42c0-10 10-12 10-16z" fill="none" stroke="#1f86b8" stroke-width="4" stroke-linejoin="round"/><rect x="41" y="8" width="18" height="10" rx="3" fill="#1f86b8"/><path d="M40 63v13" stroke="#fff" stroke-width="3.5" stroke-linecap="round" opacity=".75"/></svg>`,
+'🥤':`<svg viewBox="0 0 100 100"><path d="M54 30l7-21h14" fill="none" stroke="#ffb02e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><path d="M29 40h42l-5 46H34z" fill="#e63950" stroke="#a81c2e" stroke-width="4" stroke-linejoin="round"/><path d="M31.4 58h37.2l-1.1 12H32.5z" fill="#fff" fill-opacity=".85"/><rect x="25" y="30" width="50" height="11" rx="5" fill="#fff" stroke="#a81c2e" stroke-width="4"/></svg>`,
+'🥜':`<svg viewBox="0 0 100 100"><g transform="rotate(-35 50 50)"><path d="M50 41.5A19 19 0 1 0 50 58.5A19 19 0 1 0 50 41.5z" fill="#e0ad66" stroke="#9a6a2c" stroke-width="4" stroke-linejoin="round"/><g fill="#9a6a2c" opacity=".55"><circle cx="27" cy="46" r="2"/><circle cx="36" cy="55" r="2"/><circle cx="26" cy="57" r="2"/><circle cx="64" cy="44" r="2"/><circle cx="73" cy="53" r="2"/><circle cx="63" cy="57" r="2"/></g><path d="M20 44a14 14 0 0 1 9-8" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".55"/></g></svg>`};
+const art=p=>{if(p.e)return `<div class="emo">${IC[p.e]||''}</div>`;if(p.g!=null)return sv(p);const o={u:p.img,t:p.t||'ph'};const f=p.h?` style="filter:hue-rotate(${p.h}deg) drop-shadow(0 14px 14px rgba(0,0,0,.25))"`:'';const cp=(p.g==null&&['fakh','rice','tagen','kosh','qash'].includes(p.k))?' cp':'';return `<img class="${o.t}${cp}" src="${o.u}" alt=""${f}>`};
+const WAI=`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>`,PHI=`<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>`;
+const count=()=>Object.values(cart).reduce((a,b)=>a+b,0);
+const LST=()=>P.filter(p=>p.k==cat);
+const total=()=>P.reduce((s,p)=>s+(cart[p.id]||0)*p.pr,0);
+
+
+/* ===== رسومات المنتجات: كل منتج بلونه وزينته ===== */
+const mix=(h,t)=>{const n=parseInt(h.slice(1),16),f=k=>Math.round(((n>>k)&255)*(1-t)+255*t);return `rgb(${f(16)},${f(8)},${f(0)})`};
+const sl=(a,b)=>`<circle r="12" fill="${b}"/><circle r="9.5" fill="${a}"/><path d="M0-9.5V9.5M-9.5 0H9.5M-6.7-6.7L6.7 6.7M6.7-6.7L-6.7 6.7" stroke="${b}" stroke-width="1" opacity=".7"/>`;
+const fr=(a,b)=>`<circle r="10" fill="${a}"/><circle cx="-3" cy="-3" r="3" fill="#fff" opacity=".35"/><path d="M0-10q1-5 5-6" stroke="${b||'#4a7a2a'}" stroke-width="2" fill="none"/>`;
+const GAR={str:`<path d="M0-9c8-2 11 4 9 10-2 7-7 11-9 12-2-1-7-5-9-12-2-6 1-12 9-10z" fill="#e8365d"/><path d="M-5-9l5-4 5 4z" fill="#3a9a3a"/>`,
+man:`<rect x="-11" y="-3" width="10" height="10" rx="2" fill="#ffb81c"/><rect x="0" y="-9" width="10" height="10" rx="2" fill="#ffcf3f"/><rect x="2" y="3" width="9" height="9" rx="2" fill="#f5a30c"/>`,
+ora:sl('#ff9a1a','#ffcf70'),lem:sl('#f6e65a','#fff3a0'),kiw:sl('#8bc34a','#5a8f2a'),can:sl('#ffb36b','#9ed36a'),
+gua:fr('#f29b9b'),pea:fr('#ffb089'),app:fr('#d94242'),plu:fr('#7b2d5f'),
+ban:`<path d="M-12 4q10 10 24-8" stroke="#f6d23c" stroke-width="7" fill="none" stroke-linecap="round"/>`,
+pom:`<circle cx="-5" cy="-3" r="3.5" fill="#b3122e"/><circle cx="4" cy="-5" r="3.5" fill="#d1273f"/><circle cx="0" cy="4" r="3.5" fill="#b3122e"/><circle cx="7" cy="3" r="3.5" fill="#d1273f"/>`,
+wat:`<path d="M-12-4A12 12 0 0 0 12-4z" fill="#ff4d5e"/><path d="M-12-4h24" stroke="#3aa34a" stroke-width="3"/>`,
+dat:`<ellipse cx="-4" cy="0" rx="6" ry="9" fill="#6b3f1d"/><ellipse cx="6" cy="2" rx="6" ry="9" fill="#8a5a3c"/>`,
+avo:`<ellipse rx="9" ry="12" fill="#5f7f1e"/><ellipse rx="7" ry="10" fill="#cfe27a"/><circle cy="2" r="4" fill="#6b3f1d"/>`,
+cho:`<rect x="-10" y="-7" width="20" height="14" rx="2" fill="#5a2f17"/><path d="M0-7v14M-10 0h20" stroke="#3b1c0b"/>`,
+lot:`<rect x="-11" y="-6" width="22" height="12" rx="3" fill="#d9a066"/><path d="M-6-6v12M0-6v12M6-6v12" stroke="#b9772a" opacity=".6"/>`};
+const FRU=[['أفوكادو','#a8c957','avo'],['فراولة','#e8365d','str'],['مانجو','#ffb81c','man'],['برتقال','#ff8a00','ora'],['جوافة','#f29b9b','gua'],['موز','#f3df8a','ban'],['كانتالوب','#ffb36b','can'],['ليمون','#d4e45a','lem'],['برقوق','#7b2d5f','plu'],['خوخ','#ffb089','pea'],['رمان','#b3122e','pom'],['بطيخ','#ff4d5e','wat'],['تفاح','#d94242','app'],['بلح','#8a5a3c','dat'],['كيوي','#8bc34a','kiw'],['لوتس','#c98a4b','lot'],['كيت كات','#6b3a1e','cho'],['سنيكرز','#7a4a22','cho'],['جلاكسي','#8a5a3a','cho']];
+const DEF={yog:['#f4ead9',''],choc:['#6b3a1e','cho'],fresh:['#ffb81c','']};
+function glass(p){const n=nm(p)+' '+(p.d||''),r=FRU.find(x=>n.includes(x[0]))||[0,...(DEF[p.k]||['#ecd3a8',''])];
+ const c=r[1],g=r[2],milk=/لبن|زبادي|ميلك|رضعة|آيس|قشطة/.test(n),c2=milk?mix(c,.35):c,id='g'+p.id;
+ return `<svg viewBox="0 0 120 160"><defs><linearGradient id="${id}" x1="0" x2="1"><stop offset="0" stop-color="${c}"/><stop offset=".45" stop-color="${mix(c,.3)}"/><stop offset="1" stop-color="${c}"/></linearGradient><clipPath id="c${id}"><path d="M30 36h60l-8 100q-1 8-9 8H47q-8 0-9-8z"/></clipPath></defs>
+<path d="M76 8L68 96" stroke="${g=='str'||g=='plu'?'#fff':'#e4570f'}" stroke-width="5" stroke-linecap="round"/>
+<g clip-path="url(#c${id})"><rect x="20" y="52" width="80" height="100" fill="url(#${id})" opacity=".95"/>${milk?`<ellipse cx="60" cy="52" rx="32" ry="7" fill="#fff" opacity=".85"/>`:''}<path d="M42 62l5 66" stroke="#fff" stroke-width="4" opacity=".35" stroke-linecap="round"/><circle cx="74" cy="100" r="2.5" fill="#fff" opacity=".4"/><circle cx="68" cy="116" r="2" fill="#fff" opacity=".4"/></g>
+<path d="M30 36h60l-8 100q-1 8-9 8H47q-8 0-9-8z" fill="#fff" fill-opacity=".1" stroke="#fff" stroke-opacity=".85" stroke-width="3" stroke-linejoin="round"/><rect x="40" y="146" width="40" height="5" rx="2.5" fill="#fff" opacity=".55"/>
+<g transform="translate(94 36)">${GAR[g]||''}</g><g transform="translate(33 36)"><path d="M0 0q-9-8-2-15 9 4 2 15z" fill="#3fa34d"/><path d="M2 0q9-8 4-15-9 3-4 15z" fill="#2e8a3c"/></g></svg>`}
+function waffle(p){const n=nm(p),pan=n.includes('بان كيك');let t='<path d="M26 40q16-14 32 0t32 0M26 62q16-14 32 0t32 0M26 84q16-14 32 0t32 0" stroke="#4a2410" stroke-width="5" fill="none" stroke-linecap="round"/>';
+ if(n.includes('بيستاشيو'))t=t.replace('#4a2410','#7fae3a');
+ if(n.includes('لوتس'))t='<g fill="#c98a4b"><circle cx="38" cy="44" r="6"/><circle cx="62" cy="38" r="5"/><circle cx="82" cy="52" r="6"/><circle cx="48" cy="70" r="6"/><circle cx="74" cy="78" r="5"/></g><rect x="52" y="48" width="22" height="12" rx="3" fill="#d9a066" transform="rotate(-20 63 54)"/>';
+ else if(/أوريو|هوهوز|توينكز/.test(n))t='<g fill="#2b2220"><circle cx="40" cy="46" r="9"/><circle cx="78" cy="42" r="9"/><circle cx="60" cy="74" r="9"/></g><g stroke="#fff" stroke-width="2"><path d="M33 46h14M71 42h14M53 74h14"/></g>';
+ else if(n.includes('موز'))t='<g fill="#f6d23c" stroke="#d9b020" stroke-width="2"><circle cx="40" cy="46" r="9"/><circle cx="64" cy="40" r="9"/><circle cx="80" cy="62" r="9"/><circle cx="52" cy="70" r="9"/></g>'+t;
+ else if(n.includes('آيس'))t='<circle cx="60" cy="56" r="22" fill="#fff1c9"/><circle cx="52" cy="48" r="6" fill="#fff" opacity=".6"/><circle cx="60" cy="32" r="5" fill="#d1273f"/>';
+ else if(/فواكه|فور/.test(n))t='<g transform="translate(42 46)">'+GAR.str+'</g><g transform="translate(78 44)">'+sl('#8bc34a','#5a8f2a')+'</g><g transform="translate(60 76)">'+GAR.man+'</g>';
+ const body=pan?`<g fill="#e9b45f" stroke="#c98a3a" stroke-width="2"><ellipse cx="60" cy="88" rx="40" ry="12"/><ellipse cx="60" cy="76" rx="40" ry="12"/><ellipse cx="60" cy="64" rx="40" ry="12"/></g><g transform="translate(0 20) scale(1)">${n.includes('فواكه')?'<g transform="translate(46 40)">'+GAR.str+'</g><g transform="translate(74 42)">'+sl('#8bc34a','#5a8f2a')+'</g>':'<path d="M30 56q15-10 30 0t30 0" stroke="#4a2410" stroke-width="6" fill="none" stroke-linecap="round"/>'}</g>`
+ :`<rect x="22" y="22" width="76" height="76" rx="14" fill="#e0a64b" stroke="#b9772a" stroke-width="3"/><path d="M22 47h76M22 72h76M47 22v76M72 22v76" stroke="#b9772a" stroke-width="3"/>${t}`;
+ return `<svg viewBox="0 0 120 120"><ellipse cx="60" cy="104" rx="52" ry="10" fill="#fff" opacity=".9"/>${body}</svg>`}
+function scoops(p){const k=/٣|3/.test(nm(p));const sc=(x,y,c)=>`<circle cx="${x}" cy="${y}" r="20" fill="${c}"/><circle cx="${x-7}" cy="${y-7}" r="5" fill="#fff" opacity=".45"/>`;
+ return `<svg viewBox="0 0 120 120">${k?sc(44,70,'#f9b6c8')+sc(76,70,'#fff1c9')+sc(60,44,'#8a5a3c'):sc(44,64,'#f9b6c8')+sc(76,64,'#fff1c9')}<path d="M32 82h56l-7 28q-1 5-6 5H45q-5 0-6-5z" fill="#fff" stroke="#e4570f" stroke-width="3"/></svg>`}
+const sv=p=>p.k=='waffle'?waffle(p):p.k=='ice'?scoops(p):glass(p);
+function build(){
+  $('#chips').innerHTML=CATS.map(c=>`<button class="chip${c.k==cat?' on':''}" data-k="${c.k}">${c[L]}</button>`).join('');
+  $('#stage').innerHTML=LST().map((p,i)=>`<div class="jar" data-i="${i}" style="aspect-ratio:${CATS.find(c=>c.k==cat).r}">${art(p)}</div>`).join('');
+  $('#grid').innerHTML=LST().map(p=>`<div class="card"><div class="im" data-o="${p.id}">${art(p)}</div><h3>${nm(p)}</h3><span>${p.pr} ${t('cur')}</span><button data-a="${p.id}">${t('add')}</button></div>`).join('');
+  $('.dots').innerHTML=LST().map(()=>'<i></i>').join('');
+  $('#all h2').textContent=CATS.find(c=>c.k==cat)[L];
+  pos();
+}
+function pos(){
+  const n=LST().length,g=Math.min(innerWidth*.34,260);
+  $$('.jar').forEach((j,i)=>{
+    let o=(i-cur+n)%n;if(o>n/2)o-=n;const a=Math.abs(o);
+    j.style.transform=`translate(-50%,-50%) translateX(${o*g}px) rotate(${o*14}deg) scale(${a?.62:1})`;
+    j.style.opacity=a>1?0:1;j.style.filter=a?'blur(1.5px)':'none';j.style.zIndex=a?1:3;j.style.pointerEvents=a>1?'none':'auto';
+  });
+  $$('.dots i').forEach((d,i)=>d.classList.toggle('on',i==cur));
+  const p=LST()[cur];$('#pn').textContent=nm(p);$('#pd').textContent=ds(p)+' · '+p.pr+' '+t('cur');$('#disc').dataset.o=p.id;
+}
+const step=d=>{cur=(cur+d+LST().length)%LST().length;pos()};
+const man=d=>{last=Date.now();step(d)};
+setInterval(()=>{if(Date.now()-last>6000&&!$('.ov.on'))step(1)},5000);
+
+/* سحب / ضغط على المنتجات */
+const st=$('#stage');let sx=null,mv=0;
+st.onpointerdown=e=>{sx=e.clientX;mv=0};
+st.onpointermove=e=>{if(sx!=null)mv=e.clientX-sx};
+st.onpointerup=st.onpointercancel=e=>{
+  if(sx==null)return;sx=null;
+  if(Math.abs(mv)>40)return man(mv<0?1:-1);
+  const j=e.target.closest('.jar');if(!j)return;
+  const i=+j.dataset.i;last=Date.now();
+  if(i==cur)openP(LST()[i].id);else{cur=i;pos()}
+};
+addEventListener('keydown',e=>{if(e.key=='ArrowLeft')man(-1);if(e.key=='ArrowRight')man(1)});
+addEventListener('resize',pos);
+
+/* صفحة المنتج */
+function openP(id){sp=P.find(p=>p.id==id);sq=1;drawSheet();show('sheet')}
+function drawSheet(){const p=sp;$('#sheet').innerHTML=`<div class="big">${art(p)}</div><h2>${nm(p)}</h2><p class="sd">${ds(p)}</p><div class="pr">${p.pr} ${t('cur')}</div><div class="q"><button data-q="-1">−</button><b>${sq}</b><button data-q="1">+</button></div><button class="cta2" data-add="${p.id}">${t('add')} · ${sq*p.pr} ${t('cur')}</button><button class="wa" data-now="${p.id}" style="margin-top:10px"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>${t('now')}</button>`}
+const show=id=>{$('#'+id).classList.add('on');$('#ov').classList.add('on')};
+const closeAll=()=>$$('#sheet,#cart,#ov').forEach(e=>e.classList.remove('on'));
+$('#ov').onclick=closeAll;
+
+/* السلة */
+function add(id,q){
+  cart[id]=Math.max(0,(cart[id]||0)+q);if(!cart[id])delete cart[id];
+  $('#cnt').textContent=count();
+  if(q>0)$('#cnt').animate([{transform:'scale(1.6)'},{transform:'scale(1)'}],250);
+  if($('#cart').classList.contains('on'))drawCart();
+}
+function drawCart(){
+  const nv=$('#cn')?.value||'',av=$('#ca')?.value||'';
+  const rows=P.filter(p=>cart[p.id]).map(p=>`<div class="row"><div class="th">${art(p)}</div><div class="rn"><b>${nm(p)}</b><small>${cart[p.id]*p.pr} ${t('cur')}</small></div><div class="q s"><button data-c="${p.id}" data-d="-1">−</button><b>${cart[p.id]}</b><button data-c="${p.id}" data-d="1">+</button></div></div>`).join('');
+  $('#cart').innerHTML=`<div class="ch"><h2>${t('cart')}</h2><button data-x aria-label="close"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="#7a3b1d" stroke-width="3" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div class="rows">${rows||`<p class="em">${t('empty')}</p>`}</div>${count()?`<div class="cf"><input id="cn" placeholder="${t('nm')}"><input id="ca" placeholder="${t('ad')}"><div class="tt"><span>${t('tot')}</span><b>${total()} ${t('cur')}</b></div><button class="wa" data-go>${WAI}${t('co')}</button><a class="cl" href="tel:${CFG.tel[0]}">${PHI}${t('call')}</a></div>`:''}`;
+  if(count()){$('#cn').value=nv;$('#ca').value=av}
+}
+/* الشيك أوت: رسالة واتساب جاهزة بالطلب */
+function sendWA(m){const u='https://wa.me/'+CFG.wa+'?text='+encodeURIComponent(m);window.open(u,'_blank')||(location.href=u)}
+function orderNow(id){const p=P.find(x=>x.id==id);sendWA(`طلب جديد من الموقع - ${CFG.brand.ar}\n\n• ${sq}× ${p.ar} = ${sq*p.pr} ج.م\n\nالإجمالي: ${sq*p.pr} ج.م`)}
+function checkout(){
+  const lines=P.filter(p=>cart[p.id]).map(p=>`• ${cart[p.id]}× ${p.ar} = ${cart[p.id]*p.pr} ج.م`);
+  let m=`طلب جديد من الموقع - ${CFG.brand.ar}\n\n${lines.join('\n')}\n\nالإجمالي: ${total()} ج.م`;
+  const n=$('#cn').value.trim(),a=$('#ca').value.trim();
+  if(n)m+=`\nالاسم: ${n}`;if(a)m+=`\nالعنوان: ${a}`;
+  sendWA(m);
+}
+
+document.addEventListener('click',e=>{
+  const d=e.target.closest('button,[data-o]');if(!d)return;const D=d.dataset;
+  if(D.a)add(+D.a,1);
+  else if(D.o)openP(+D.o);
+  else if(D.q){sq=Math.max(1,sq+ +D.q);drawSheet()}
+  else if(D.add){add(+D.add,sq);closeAll()}
+  else if(D.c)add(+D.c,+D.d);
+  else if(D.go)checkout();
+  else if(D.now)orderNow(+D.now);
+  else if(D.k){cat=D.k;cur=0;last=Date.now();build()}
+  else if(D.x!==undefined)closeAll();
+  else if(D.n)man(+D.n);
+  else if(d.id=='cartBtn'){drawCart();show('cart')}
+  else if(d.id=='lang'){L=L=='ar'?'en':'ar';applyLang()}
+});
+
+function applyLang(){
+  document.documentElement.lang=L;document.documentElement.dir=L=='ar'?'rtl':'ltr';
+  $$('[data-t]').forEach(e=>e.textContent=t(e.dataset.t));
+  $('#lang').textContent=t('lang');
+  $('#logo').innerHTML=CFG.logo?`<img src="${CFG.logo}" alt="">`:CFG.brand[L];
+  document.title=CFG.brand[L];
+  build();
+  if($('#sheet').classList.contains('on'))drawSheet();
+  if($('#cart').classList.contains('on'))drawCart();
+}
+/* الكلام الدايري على القوس */
+function ring(){try{
+  const L=$('#rp').getTotalLength(),tx=$('#rt'),tp=$('#tp');
+  tx.style.letterSpacing='0px';tp.textContent=CFG.ring;
+  const u=tx.getComputedTextLength(),r=Math.max(1,Math.round(L/u));
+  tp.textContent=CFG.ring.repeat(r);
+  tx.style.letterSpacing=((L-u*r)/tp.textContent.length)+'px';
+}catch(_){}}
+$('#fabw').href=$('#cw').href='https://wa.me/'+CFG.wa;$('#fabc').href=$('#c1').href='tel:'+CFG.tel[0];$('#c2').href='tel:'+CFG.tel[1];$('#n1').textContent=CFG.tel[0];$('#n2').textContent=CFG.tel[1];
+applyLang();ring();
+if(document.fonts)document.fonts.ready.then(ring);
+
+/* شاشة التحميل: 4.5 ثانية ثم تختفي */
+(()=>{const sp=$('#splash');if(CFG.logo){$('#spl').src=CFG.logo;const fi=document.createElement('link');fi.rel='icon';fi.href=CFG.logo;document.head.appendChild(fi)}else $('.sp').style.display='none';
+setTimeout(()=>{sp.classList.add('out');document.body.classList.remove('ld');setTimeout(()=>sp.remove(),900)},2500)})();
+
+const FR=[];
+(()=>{const v=$("#hv"),vp=$("#vp"),box=$("#vid");let i=-1,tm,fr=null,ft;
+const S=["hero.mp4"];
+const url=k=>k;
+const ok=()=>v.currentTime>.2&&!v.paused;
+const frames=()=>{if(fr||!FR.length)return;vp.classList.remove("on");fr=document.createElement("img");fr.id="vf";fr.alt="";box.appendChild(fr);let n=0;fr.src="data:image/jpeg;base64,"+FR[0];ft=setInterval(()=>{n=(n+1)%FR.length;fr.src="data:image/jpeg;base64,"+FR[n]},170)};
+const stop=()=>{if(fr){clearInterval(ft);fr.remove();fr=null}};
+const next=()=>{clearTimeout(tm);if(ok())return;i++;if(i>=S.length){frames();return}
+ try{v.src=url(S[i])}catch(e){return next()}v.muted=true;v.load();const r=v.play();r&&r.catch&&r.catch(()=>{});tm=setTimeout(next,2800)};
+v.addEventListener("error",()=>{if(i<S.length)next()});
+v.addEventListener("timeupdate",()=>{if(ok()){clearTimeout(tm);stop();vp.classList.remove("on")}});
+vp.addEventListener("click",()=>{v.muted=true;const r=v.play();r&&r.catch&&r.catch(()=>{})});
+setTimeout(()=>{if(!ok()&&!fr)vp.classList.add("on")},2500);next()})();
+/* الفيديو: تشغيل تلقائي بدون صوت وبيتكرر دايمًا */
+(()=>{const v=$('#hv');v.muted=true;v.defaultMuted=true;const go=()=>{const r=v.play();r&&r.catch&&r.catch(()=>{})};
+go();v.addEventListener('loadeddata',go);v.addEventListener('pause',()=>{if(!document.hidden)setTimeout(go,300)});
+['touchstart','pointerdown','click','scroll','keydown'].forEach(e=>addEventListener(e,go,{passive:true}));
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)go()})})();
+</script>
+</body>
+</html>
